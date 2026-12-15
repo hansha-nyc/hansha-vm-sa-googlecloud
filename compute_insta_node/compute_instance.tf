@@ -9,7 +9,7 @@ resource "google_service_account" "vm_sa" {
 resource "google_compute_instance" "vm_node" {
   name         = "storage-node"
   machine_type = "n2-standard-2"
-  zone         = "us-west4-b"
+  zone         = "location"
 
   boot_disk {
     initialize_params {
